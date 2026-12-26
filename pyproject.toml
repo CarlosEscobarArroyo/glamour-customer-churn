@@ -1,0 +1,11 @@
+[project]
+name = "glamour-customer-churn"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "db-dtypes>=1.5.1",
+    "google-cloud-bigquery>=3.47.2",
+    "google-cloud-bigquery-storage>=2.44.0",
+    "pandas>=3.1.1",
+    "pyarrow>=26.0.1",
+]

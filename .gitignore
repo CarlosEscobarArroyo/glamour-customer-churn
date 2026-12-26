@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials
+credentials*.json
+service-account*.json
+*.pem
+*.key
+
+# Data
+data/
+*.csv
+*.parquet
+*.xlsx
+*.pkl
+*.joblib
+
+# Testing
+.pytest_cache/
+.coverage
